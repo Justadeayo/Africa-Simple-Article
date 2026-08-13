@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wander Africa — a considered guide to ten unforgettable African destinations.">
+  <title>Wander Africa — Country Guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-image" id="heroImage" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Wander Africa home"><span>WA</span><b>Wander<br>Africa</b></a>
+        <div class="header-actions">
+          <span class="edition">The continent, deeply felt</span>
+          <button class="menu-trigger" id="menuTrigger" aria-expanded="false" aria-controls="countryMenu">Explore countries <span class="menu-icon">☰</span></button>
+        </div>
+      </header>
+      <div class="hero-content">
+        <div class="kicker">
+          <span id="countryNumber">01</span>
+          <i></i>
+          <span id="countryRegion">Southern Africa</span>
+        </div>
+        <h1 id="countryName">South Africa</h1>
+        <p id="countryTagline">Where a continent gathers its horizons.</p>
+        <button class="scroll-cue" id="readButton">Read the story <span>↓</span></button>
+      </div>
+      <aside class="country-menu" id="countryMenu" aria-hidden="true">
+        <div class="menu-inner">
+          <p class="menu-eyebrow">Choose your next horizon</p>
+          <div class="country-list" id="countryList"></div>
+        </div>
+      </aside>
+      <div class="progress">
+        <div id="progressBar"></div>
+      </div>
+    </section>
+
+    <section class="article" id="article">
+      <div class="article-aside">
+        <div class="rule"></div>
+        <p>Field notes<br>from Africa</p>
+        <span class="compass">✧</span>
+      </div>
+      <article class="article-copy">
+        <p class="intro" id="countryIntro"></p>
+        <div class="copy-rule"></div>
+        <p id="countryStory"></p>
+        <p class="signature">Go with wonder.<br><small>— Wander Africa editorial</small></p>
+      </article>
+      <aside class="highlights">
+        <p class="aside-label">Make time for</p>
+        <div id="countryHighlights"></div>
+      </aside>
+    </section>
+
+    <section class="next-section">
+      <button class="arrow-button" id="previousButton">← <span>Previous</span></button>
+      <div class="next-meta">
+        <span>Next country</span>
+        <strong id="nextCountry">Morocco</strong>
+      </div>
+      <button class="arrow-button" id="nextButton"><span>Next</span> →</button>
+    </section>
+
+    <footer>
+      <div>
+        <div class="footer-title">◎ Wander Africa</div>
+        <p>A considered guide to the places<br>that stay with you.</p>
+      </div>
+      <div class="contact">
+        Created by Justus<br>
+        <a href="mailto:justadeayo@gmail.com">justadeayo@gmail.com</a>
+      </div>
+      <p class="year">© 2026<br>Keep exploring.</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
